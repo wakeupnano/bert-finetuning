@@ -1,0 +1,9 @@
+torch
+transformers>=5.0.0
+datasets>=3.0.0
+evaluate>=0.4.0
+accelerate>=1.0.0
+seqeval==1.2.2
+scikit-learn
+dill
+numpy
